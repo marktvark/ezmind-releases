@@ -12,6 +12,8 @@ and iPad. This repository holds only the released files, no source code.
 - **Projects on boards.** Cards with labels, deadlines and checklists.
 - **Notes.** Notebooks with sections and pages, encrypted if you like.
 - **Reminders.** Write "14:00 Dentist" and EzMind reminds you.
+- **Your own colors.** For notes, labels, columns and text. On Windows, a dropper takes a color from anywhere on
+  your screen.
 - **Light and dark mode.**
 
 ## Download
